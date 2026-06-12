@@ -1,0 +1,57 @@
+{
+"melee": {
+    "success": [
+      { "min": 1, "max": 1, "text": "The Critical Strike didn't become critical after all." },
+      { "min": 2, "max": 35, "text": "A critical hit." },
+      { "min": 36, "max": 45, "text": "Critical hit. Enemy AC reduced by 3." },
+      { "min": 46, "max": 56, "text": "You deal critical damage, and the creature must succeed on a CON. saving throw, failing which it becomes Unconscious for 1 hour." },
+      { "min": 57, "max": 65, "text": "You deal critical damage and the creature's next saving throw is at disadvantage." },
+      { "min": 66, "max": 66, "text": "You missed the attack." },
+      { "min": 67, "max": 76, "text": "You deal critical damage and the creature cannot heal until the start of your next turn." },
+      { "min": 77, "max": 77, "text": "Roll 7 D20s. If any of the rolls are 7s, you inflict 2 critical hits. If there are no 7s, you get a normal hit." },
+      { "min": 78, "max": 86, "text": "You deal critical damage and the creature's next 2 attacks will be at disadvantage." },
+      { "min": 87, "max": 93, "text": "You deal critical damage and add 1d10 to the damage." },
+      { "min": 94, "max": 97, "text": "You deal critical damage and roll a d6. Apply the effect: 1 - Stunned, 2 - Restrained, 3 - Prone, 4 - Paralyzed, 5 - Frightened, 6 - Blinded." },
+      { "min": 98, "max": 99, "text": "You deal critical damage 2 times." },
+      { "min": 100, "max": 100, "text": "You can attack the creature again as a special action. You deal critical damage." }
+    ],
+    "failure": [
+      { "min": 1, "max": 1, "text": "A special action attack is directed against you. The attack can be anything." },
+      { "min": 2, "max": 39, "text": "The weapon was knocked out of your hand 15 feet away. If you used a spell, you were grappled. DC 15 STR saving throw." },
+      { "min": 40, "max": 57, "text": "You are injured while attacking. You take 1d10 damage." },
+      { "min": 58, "max": 65, "text": "Your next attack will be from disadvantage. If you miss, you will damage a teammate." },
+      { "min": 66, "max": 66, "text": "The opponent hit you and you were Stunned until the start of your next turn." },
+      { "min": 67, "max": 83, "text": "You are pushed 15 ft. away. You cannot move again this turn." },
+      { "min": 84, "max": 99, "text": "You cannot use a reaction this turn." },
+      { "min": 100, "max": 100, "text": "Your attack still hit." }
+    ]
+  },
+  "ranged": {
+    "success": [
+      { "min": 1, "max": 1, "text": "The Critical Strike didn't become critical after all." },
+      { "min": 2, "max": 35, "text": "A critical hit." },
+      { "min": 36, "max": 45, "text": "You deal critical damage and your next attack will have advantage." },
+      { "min": 46, "max": 55, "text": "You deal critical damage, and your next 2 attacks deal an additional 2d4 damage." },
+      { "min": 56, "max": 65, "text": "You deal critical damage, and the creature's movement speed is reduced by 10 ft. on its next turn." },
+      { "min": 66, "max": 66, "text": "You missed the attack." },
+      { "min": 67, "max": 76, "text": "You deal critical damage and add 1d8 to the damage." },
+      { "min": 77, "max": 77, "text": "Roll 7 D20s. If any of the rolls are 7s, you inflict 2 critical hits. If there are no 7s, you get a normal hit." },
+      { "min": 78, "max": 84, "text": "You deal critical damage and gain a bonus action." },
+      { "min": 85, "max": 93, "text": "You deal critical damage and gain a heroic inspiration." },
+      { "min": 94, "max": 97, "text": "You deal critical damage and roll d100. If you roll above 90, you deal an additional 5d10 damage." },
+      { "min": 98, "max": 99, "text": "You deal critical damage and can use the Dodge, Dash, Disengage, or Hide action for free this turn." },
+      { "min": 100, "max": 100, "text": "You deal critical damage 2 times. You can trigger a reaction attack against any creature within range." }
+    ],
+    "failure": [
+      { "min": 1, "max": 1, "text": "Your attack hit an ally. Roll for it again." },
+      { "min": 2, "max": 30, "text": "You drop your weapon in front of you. If you cast a spell, you become Prone and your turn ends." },
+      { "min": 31, "max": 50, "text": "Your next attack will be disadvantage." },
+      { "min": 51, "max": 65, "text": "You take disadvantage on your next saving throw." },
+      { "min": 66, "max": 66, "text": "You've messed something up. You take 2d10 slashing damage." },
+      { "min": 67, "max": 80, "text": "You cannot use a reaction this turn." },
+      { "min": 81, "max": 95, "text": "Your next attack will be from a disadvantage. If you miss, the attack will hit an ally." },
+      { "min": 96, "max": 99, "text": "Your weapon jams. You can no longer attack with it this turn. If you used a spell, you cannot use a spell slot spell until the end of your next turn." },
+      { "min": 100, "max": 100, "text": "Your attack still hit." }
+    ]
+  }
+}

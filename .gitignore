@@ -1,0 +1,4 @@
+/target
+*.class
+/D20Roller
+dependecy-reduced-pom.xml
